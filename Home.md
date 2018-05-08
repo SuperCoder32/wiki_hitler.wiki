@@ -6,5 +6,5 @@ The algorithm used is BFS. It ensures that all pages at a certain "distance" fro
 
 Hold tight ma dudes, we might have done it!
 
-![]([[https://github.com/SuperCoder32/wiki_hitler/blob/master/screenshot.png|alt=screenshot]])
+![](https://github.com/SuperCoder32/wiki_hitler/blob/master/screenshot.png)
 
